@@ -1,4 +1,9 @@
 """
+Message Queue
+Author: Victor Ibhafidon
+"""
+
+"""
 Message Queue Service
 
 RabbitMQ integration for async message processing and device communication.

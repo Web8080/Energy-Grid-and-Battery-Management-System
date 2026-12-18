@@ -1,3 +1,8 @@
+"""
+001 Initial Schema
+Author: Victor Ibhafidon
+"""
+
 """Initial schema
 
 Revision ID: 001

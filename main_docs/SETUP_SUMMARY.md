@@ -100,7 +100,7 @@ uvicorn api.main:app --reload --host 0.0.0.0 --port 8000
 docker-compose -f infrastructure/docker/docker-compose.observability.yml up -d
 ```
 
-Access: http://localhost:3000 (admin/admin)
+Access: http://localhost:3000 (credentials set from environment variables, never defaults)
 
 ## 📋 Environment Variables Summary
 

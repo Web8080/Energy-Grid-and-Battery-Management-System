@@ -1,4 +1,9 @@
 """
+Security
+Author: Victor Ibhafidon
+"""
+
+"""
 Security and Authentication Utilities
 
 JWT token generation, validation, password hashing, and security utilities.

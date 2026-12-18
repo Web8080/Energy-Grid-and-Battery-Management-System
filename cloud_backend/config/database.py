@@ -1,4 +1,9 @@
 """
+Database
+Author: Victor Ibhafidon
+"""
+
+"""
 Database Configuration
 
 SQLAlchemy database setup with connection pooling and session management.

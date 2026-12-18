@@ -1,4 +1,9 @@
 """
+Settings
+Author: Victor Ibhafidon
+"""
+
+"""
 Application Configuration
 
 Centralized configuration management using environment variables
@@ -34,7 +39,7 @@ class Settings(BaseSettings):
     # Database
     DATABASE_URL: str = os.getenv(
         "DATABASE_URL",
-        "postgresql://user:password@localhost:5432/energy_grid"
+        ""
     )
     DATABASE_POOL_SIZE: int = int(os.getenv("DATABASE_POOL_SIZE", "10"))
     DATABASE_MAX_OVERFLOW: int = int(os.getenv("DATABASE_MAX_OVERFLOW", "20"))
@@ -46,7 +51,7 @@ class Settings(BaseSettings):
     # RabbitMQ
     RABBITMQ_URL: str = os.getenv(
         "RABBITMQ_URL",
-        "amqp://guest:guest@localhost:5672/"
+        ""
     )
     RABBITMQ_EXCHANGE: str = os.getenv("RABBITMQ_EXCHANGE", "energy_grid")
     

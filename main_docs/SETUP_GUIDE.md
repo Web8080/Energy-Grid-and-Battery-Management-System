@@ -71,7 +71,7 @@ docker-compose -f infrastructure/docker/docker-compose.observability.yml up -d
 ```
 
 - Prometheus: http://localhost:9090
-- Grafana: http://localhost:3000 (admin/admin)
+- Grafana: http://localhost:3000 (credentials set from environment variables, never defaults)
 
 ### 6. Test the Setup
 
@@ -88,7 +88,7 @@ curl http://localhost:8000/health
 
 Grafana is already configured and runs via Docker:
 - Access: http://localhost:3000
-- Default credentials: admin/admin
+- Default credentials: credentials set from environment variables, never defaults
 - Pre-configured dashboards for metrics visualization
 
 ### Option 2: React Dashboard (Custom Frontend)

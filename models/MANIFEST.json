@@ -1,0 +1,17 @@
+{
+  "artifact": "demand_forecaster.npz",
+  "sha256": "6901abda28ed0ed81edc7376108f92ff07053359bd13729613d5215008cd1144",
+  "metrics": {
+    "dataset": "synthetic hourly demand, seed 42, generated in code",
+    "hours": 8760,
+    "train_rows": 6873,
+    "test_rows": 1719,
+    "split": "chronological 80/20, test held out",
+    "mae_kw": 0.992,
+    "rmse_kw": 1.2463,
+    "r2": 0.9432,
+    "mape_percent": 3.494,
+    "naive_yesterday_mae_kw": 2.0021
+  },
+  "format": "numpy npz coefficients, no pickle"
+}

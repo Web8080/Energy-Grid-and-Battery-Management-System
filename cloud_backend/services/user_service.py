@@ -1,5 +1,10 @@
 """
 User Service
+Author: Victor Ibhafidon
+"""
+
+"""
+User Service
 
 Business logic for user management including authentication, authorization,
 and user CRUD operations.

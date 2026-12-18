@@ -1,4 +1,9 @@
 """
+Train Model
+Author: Victor Ibhafidon
+"""
+
+"""
 ML Model Training Pipeline
 
 Trains models for battery schedule optimization using historical
@@ -6,7 +11,7 @@ energy price and demand data.
 """
 
 import logging
-import pickle
+import json
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -142,19 +147,15 @@ class ScheduleOptimizationModel:
         Args:
             path: Path to save model
         """
-        model_data = {
-            "model": self.model,
+        metadata = {
             "feature_names": self.feature_names,
             "trained": self.trained,
-            "timestamp": datetime.utcnow().isoformat()
+            "timestamp": datetime.utcnow().isoformat(),
+            "note": "Pickle artifacts are refused. Use energy_grid.forecasting npz artifacts.",
         }
-        
         Path(path).parent.mkdir(parents=True, exist_ok=True)
-        
-        with open(path, "wb") as f:
-            pickle.dump(model_data, f)
-        
-        logger.info(f"Model saved to {path}")
+        Path(path).write_text(json.dumps(metadata, indent=2))
+        logger.info(f"Model metadata saved to {path}")
     
     @classmethod
     def load(cls, path: str) -> "ScheduleOptimizationModel":
@@ -167,16 +168,10 @@ class ScheduleOptimizationModel:
         Returns:
             Loaded model instance
         """
-        with open(path, "rb") as f:
-            model_data = pickle.load(f)
-        
-        instance = cls()
-        instance.model = model_data["model"]
-        instance.feature_names = model_data["feature_names"]
-        instance.trained = model_data["trained"]
-        
-        logger.info(f"Model loaded from {path}")
-        return instance
+        raise ValueError(
+            "Loading pickle model artifacts is refused for security. "
+            "Retrain with energy_grid.forecasting and load the npz artifact."
+        )
 
 
 def main():

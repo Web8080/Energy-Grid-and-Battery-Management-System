@@ -1,3 +1,8 @@
+"""
+  Init  
+Author: Victor Ibhafidon
+"""
+
 """Models Package"""
 
 from cloud_backend.models.schedule import Schedule, ScheduleEntry, ScheduleModel

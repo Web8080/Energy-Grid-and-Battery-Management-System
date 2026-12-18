@@ -1,5 +1,10 @@
 """
 Schedule Executor
+Author: Victor Ibhafidon
+"""
+
+"""
+Schedule Executor
 
 Handles actual battery command execution on the Raspberry Pi.
 This module interfaces with hardware controllers to execute

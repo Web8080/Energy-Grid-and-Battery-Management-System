@@ -1,4 +1,9 @@
 """
+Analytics Api
+Author: Victor Ibhafidon
+"""
+
+"""
 Analytics Backend API
 
 REST API endpoints for analytics queries, reporting, and dashboard data.

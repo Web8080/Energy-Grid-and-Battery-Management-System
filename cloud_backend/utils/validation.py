@@ -1,4 +1,9 @@
 """
+Validation
+Author: Victor Ibhafidon
+"""
+
+"""
 Schedule Validation Utilities
 
 Validates battery schedule entries to ensure they meet all constraints

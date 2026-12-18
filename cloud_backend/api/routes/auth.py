@@ -1,4 +1,9 @@
 """
+Auth
+Author: Victor Ibhafidon
+"""
+
+"""
 Authentication API Routes
 
 REST API endpoints for user authentication, registration, and token management.

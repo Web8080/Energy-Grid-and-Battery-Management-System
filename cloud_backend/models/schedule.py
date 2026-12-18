@@ -1,4 +1,9 @@
 """
+Schedule
+Author: Victor Ibhafidon
+"""
+
+"""
 Schedule Data Models
 
 SQLAlchemy models and Pydantic schemas for battery schedules.

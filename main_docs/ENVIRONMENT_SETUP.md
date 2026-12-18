@@ -69,7 +69,7 @@ The main `.env` file is located at the project root:
 | `DATABASE_URL` | ✅ Yes | - | PostgreSQL connection string |
 | `SECRET_KEY` | ✅ Yes | - | JWT signing key (32+ chars) |
 | `REDIS_URL` | ✅ Yes | `redis://localhost:6379/0` | Redis connection |
-| `RABBITMQ_URL` | ✅ Yes | `amqp://guest:guest@localhost:5672/` | RabbitMQ connection |
+| `RABBITMQ_URL` | ✅ Yes | `set from environment, no default` | RabbitMQ connection |
 | `CORS_ORIGINS` | 🟡 Recommended | `http://localhost:3000,...` | Allowed origins |
 | `API_KEY` | 🟢 Optional | - | External API key |
 | `DEBUG` | 🟢 Optional | `false` | Debug mode (never `true` in production) |

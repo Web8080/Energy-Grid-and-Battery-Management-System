@@ -1,0 +1,2 @@
+{"run": "forecast-2026-12-18", "dataset": "synthetic hourly demand seed 42", "split": "chronological 80/20", "mae_kw": 0.992, "r2": 0.9432, "artifact": "models/demand_forecaster.npz"}
+{"run": "simulation-2026-12-18", "devices": 12, "intervals": 48, "source": "simulated", "baseline_cost_gbp": 263.502, "optimised_cost_gbp": 242.1314, "simulated_saving_percent": 8.11}

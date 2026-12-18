@@ -1,5 +1,10 @@
 """
 Device Service
+Author: Victor Ibhafidon
+"""
+
+"""
+Device Service
 
 Business logic for device management including registration,
 status tracking, and acknowledgement processing.

@@ -113,7 +113,7 @@ docker-compose -f infrastructure/docker/docker-compose.observability.yml up -d
 ```
 
 **Access**:
-- Grafana: http://localhost:3000 (admin/admin)
+- Grafana: http://localhost:3000 (credentials set from environment variables, never defaults)
 - Prometheus: http://localhost:9090
 
 ### Step 8: Test Device Daemon (Simulation)
@@ -172,7 +172,7 @@ curl -X POST http://localhost:8000/auth/login \
 
 **Grafana** (Monitoring):
 - URL: http://localhost:3000
-- Credentials: admin/admin
+- Credentials: credentials set from environment variables, never defaults
 
 **React Dashboard** (Custom):
 - Not yet built - see `DASHBOARD_SETUP.md` for options

@@ -1,4 +1,9 @@
 """
+Device
+Author: Victor Ibhafidon
+"""
+
+"""
 Device Data Models
 
 SQLAlchemy models and Pydantic schemas for device management.

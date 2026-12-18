@@ -1,5 +1,10 @@
 """
 Schedule Service
+Author: Victor Ibhafidon
+"""
+
+"""
+Schedule Service
 
 Business logic for schedule management including CRUD operations,
 caching, and distribution coordination.

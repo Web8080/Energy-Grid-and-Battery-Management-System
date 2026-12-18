@@ -1,4 +1,9 @@
 """
+Dependencies
+Author: Victor Ibhafidon
+"""
+
+"""
 Authentication Dependencies
 
 FastAPI dependencies for authentication and authorization.

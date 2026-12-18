@@ -1,4 +1,9 @@
 """
+Main
+Author: Victor Ibhafidon
+"""
+
+"""
 Cloud Backend API Main Application
 
 FastAPI application providing REST API endpoints for schedule management,

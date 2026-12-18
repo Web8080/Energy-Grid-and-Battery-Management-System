@@ -1,4 +1,9 @@
 """
+Schedule Ingestion
+Author: Victor Ibhafidon
+"""
+
+"""
 Schedule Ingestion Service
 
 Fetches battery schedules from external REST API, validates JSON structure,

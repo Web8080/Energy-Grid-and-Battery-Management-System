@@ -1,4 +1,9 @@
 """
+Devices
+Author: Victor Ibhafidon
+"""
+
+"""
 Device Management API Routes
 
 REST API endpoints for device registration, status tracking, and

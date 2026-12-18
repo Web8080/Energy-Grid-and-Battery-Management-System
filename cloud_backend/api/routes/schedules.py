@@ -1,4 +1,9 @@
 """
+Schedules
+Author: Victor Ibhafidon
+"""
+
+"""
 Schedule Management API Routes
 
 REST API endpoints for creating, retrieving, updating, and deleting

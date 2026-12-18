@@ -1,4 +1,9 @@
 """
+User
+Author: Victor Ibhafidon
+"""
+
+"""
 User Data Models
 
 SQLAlchemy models and Pydantic schemas for user management and authentication.

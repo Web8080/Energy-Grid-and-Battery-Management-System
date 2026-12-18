@@ -1,4 +1,9 @@
 """
+Battery Daemon
+Author: Victor Ibhafidon
+"""
+
+"""
 Battery Execution Daemon
 
 Raspberry Pi daemon that polls for schedules, validates them, executes

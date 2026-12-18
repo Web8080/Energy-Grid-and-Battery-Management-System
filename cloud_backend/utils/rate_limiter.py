@@ -1,4 +1,9 @@
 """
+Rate Limiter
+Author: Victor Ibhafidon
+"""
+
+"""
 Rate Limiting Middleware
 
 Implements rate limiting to prevent abuse and DoS attacks.
